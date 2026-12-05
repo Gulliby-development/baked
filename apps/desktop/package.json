@@ -67,8 +67,8 @@
   },
   "trustedDependencies": ["electron"],
   "overrides": {
-    "app-builder-lib": { "minimatch": "^11.0.1" },
-    "@electron/universal": { "minimatch": "^11.0.1" },
-    "filelist": { "minimatch": "^11.0.1" }
+    "app-builder-lib": { "minimatch": "^11.0.8" },
+    "@electron/universal": { "minimatch": "^11.0.8" },
+    "filelist": { "minimatch": "^11.0.8" }
   }
 }

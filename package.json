@@ -110,6 +110,6 @@
     "@opentui/core-win32-x64": "0.9.7"
   },
   "overrides": {
-    "minimatch": "^11.0.1"
+    "minimatch": "^11.0.8"
   }
 }
