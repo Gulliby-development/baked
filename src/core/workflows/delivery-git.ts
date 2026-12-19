@@ -139,11 +139,7 @@ export async function git(
 
 /** Why a push or remote query failed, read from Git's own messages. */
 export type RemoteFailure =
-  | "non_fast_forward"
-  | "hook_rejected"
-  | "auth"
-  | "remote_unreachable"
-  | "failed";
+  "non_fast_forward" | "hook_rejected" | "auth" | "remote_unreachable" | "failed";
 export function classifyRemoteFailure(stderr: string): RemoteFailure {
   const text = stderr.toLowerCase();
   if (/non-fast-forward|\(fetch first\)|\[rejected\]|stale info|already exists/.test(text))

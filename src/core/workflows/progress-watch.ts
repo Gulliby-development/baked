@@ -7,11 +7,7 @@ import { canonical, hashJson } from "../specs/hash.js";
 import { normalizeCheckOutput } from "./repeated-failure.js";
 
 export type WatchSignal =
-  | "repeated-reads"
-  | "no-edits"
-  | "same-failure"
-  | "no-edit-tool"
-  | "unchecked-spend";
+  "repeated-reads" | "no-edits" | "same-failure" | "no-edit-tool" | "unchecked-spend";
 export interface WatchFinding {
   signal: WatchSignal;
   /** One sentence for the steering message, the event and the activity feed. */

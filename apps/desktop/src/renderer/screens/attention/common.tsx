@@ -35,9 +35,7 @@ export function errorText(error: unknown): string {
 }
 
 export type Load<T> =
-  | { state: "loading" }
-  | { state: "error"; message: string }
-  | { state: "ready"; value: T };
+  { state: "loading" } | { state: "error"; message: string } | { state: "ready"; value: T };
 
 /**
  * Reads `key` through the shared query cache: what was shown last at once, fetched again on every

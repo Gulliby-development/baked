@@ -27,15 +27,7 @@ export function applyWorkflowEvent(
 }
 
 export type WorkflowScreen =
-  | "home"
-  | "run"
-  | "new"
-  | "gates"
-  | "editor"
-  | "initiatives"
-  | "routing"
-  | "usage"
-  | "workflows";
+  "home" | "run" | "new" | "gates" | "editor" | "initiatives" | "routing" | "usage" | "workflows";
 /** Compact status shown outside the panel while a run is tracked in this tab session. */
 export interface WorkflowBadge {
   runId: string;

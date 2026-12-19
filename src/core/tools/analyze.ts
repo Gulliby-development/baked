@@ -8,12 +8,7 @@ import { isForbidden } from "../security/forbidden.js";
 import { fallbackTracked } from "./intelligence-helpers.js";
 
 type AnalyzeAction =
-  | "diagnostics"
-  | "type_info"
-  | "outline"
-  | "code_actions"
-  | "unused"
-  | "symbol_diff";
+  "diagnostics" | "type_info" | "outline" | "code_actions" | "unused" | "symbol_diff";
 
 interface AnalyzeArgs {
   action: AnalyzeAction;

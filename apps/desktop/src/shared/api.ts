@@ -6,14 +6,7 @@
 import type { RecoveryAdvice } from "../../../../src/core/workflows/remedies-model.js";
 
 export type RunState =
-  | "created"
-  | "running"
-  | "waiting"
-  | "paused"
-  | "blocked"
-  | "completed"
-  | "failed"
-  | "cancelled";
+  "created" | "running" | "waiting" | "paused" | "blocked" | "completed" | "failed" | "cancelled";
 
 export interface ProjectOverview {
   sessions: number;

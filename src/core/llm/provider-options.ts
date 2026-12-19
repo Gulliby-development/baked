@@ -127,13 +127,7 @@ function getClaudeGen(model: string): ClaudeGen {
 const GPT_REASONING = /^gpt-([5-9]|\d{2,})/;
 
 export type ModelFamily =
-  | "claude"
-  | "openai"
-  | "google"
-  | "xai"
-  | "deepseek"
-  | "deepseek-reasoner"
-  | "other";
+  "claude" | "openai" | "google" | "xai" | "deepseek" | "deepseek-reasoner" | "other";
 
 export function detectModelFamily(modelId: string): ModelFamily {
   const { provider } = parseModelId(modelId);

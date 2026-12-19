@@ -38,11 +38,7 @@ export const EVIDENCE_DECISION_KIND = "evidence-decision";
 export const EVIDENCE_DECISIONS_DIR = "conflicts/evidence/";
 
 export type EvidenceSite =
-  | "analysis-request"
-  | "review-request"
-  | "platform-limit"
-  | "docs-example"
-  | "prescribed-rows";
+  "analysis-request" | "review-request" | "platform-limit" | "docs-example" | "prescribed-rows";
 export type EvidenceState = "verified" | "unverified" | "absent";
 
 export interface EvidenceInput {

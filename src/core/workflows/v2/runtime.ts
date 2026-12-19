@@ -29,10 +29,7 @@ export function parseRunDefinition(json: string): RunDefinition {
 
 /** The v1 stage mechanism that executes a v2 stage; `report` and `decompose` are the ones v2 adds. */
 export type StageKind =
-  | WorkflowDefinition["stages"][number]["kind"]
-  | "report"
-  | "decompose"
-  | "wait";
+  WorkflowDefinition["stages"][number]["kind"] | "report" | "decompose" | "wait";
 
 const AGENT_KINDS: Partial<Record<Stage["produces"], StageKind>> = {
   research: "research",

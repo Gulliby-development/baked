@@ -30,11 +30,7 @@ async function resolveSymbolRange(
 }
 
 type RefactorAction =
-  | "extract_function"
-  | "extract_variable"
-  | "format"
-  | "format_range"
-  | "organize_imports";
+  "extract_function" | "extract_variable" | "format" | "format_range" | "organize_imports";
 
 interface RefactorArgs {
   action: RefactorAction;

@@ -11,12 +11,7 @@ import { ApiError, call } from "./api.js";
  */
 
 export type InitiativeStatus =
-  | "decomposing"
-  | "awaiting_approval"
-  | "active"
-  | "paused"
-  | "completed"
-  | "refused";
+  "decomposing" | "awaiting_approval" | "active" | "paused" | "completed" | "refused";
 
 export type FeatureState =
   | "proposed"
@@ -266,12 +261,7 @@ export interface TokenSpan {
  * for the rest scaled by them), finished feature runs, runs of the workflow, any run, or defaults.
  */
 export type EstimateBasis =
-  | "measured"
-  | "calibrated"
-  | "initiative-history"
-  | "workflow-history"
-  | "history"
-  | "defaults";
+  "measured" | "calibrated" | "initiative-history" | "workflow-history" | "history" | "defaults";
 /** `GET /v1/initiatives/ID/estimate`: the level and token range of the split, from run history. */
 export interface InitiativeEstimate {
   level: 1 | 2 | 3 | 4 | 5;

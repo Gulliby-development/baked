@@ -129,8 +129,7 @@ export interface SurgicalOperation {
 
 /** Result from surgicalEdit() — before/after content for the CAS + undo pipeline. */
 export type SurgicalResult =
-  | { ok: true; before: string; after: string; details: string[] }
-  | { ok: false; error: string };
+  { ok: true; before: string; after: string; details: string[] } | { ok: false; error: string };
 
 let tsMorphModule: TsMorphModule | null = null;
 

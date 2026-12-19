@@ -13,8 +13,7 @@ export interface NotificationsChange {
 }
 
 export type NotificationsResult =
-  | { ok: true; value: NotificationsConfig }
-  | { ok: false; error: string };
+  { ok: true; value: NotificationsConfig } | { ok: false; error: string };
 
 /** The URL form the desktop app accepts too: http(s) with no spaces. */
 export function isWebhookUrl(url: string): boolean {

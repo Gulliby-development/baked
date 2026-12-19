@@ -265,8 +265,7 @@ export const EFFORTS: readonly Effort[] = ["default", "low", "medium", "high", "
  */
 export type RouteContext = "default" | "max" | "auto" | number;
 export type Route =
-  | string
-  | { model: string; effort?: Effort; fallback?: string[]; context?: RouteContext };
+  string | { model: string; effort?: Effort; fallback?: string[]; context?: RouteContext };
 export type IndependentReview = "off" | "warn" | "require" | "provider";
 export type CriticMode = "off" | "advise" | "select" | "earlyStop";
 

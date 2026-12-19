@@ -169,12 +169,7 @@ export interface FeatureToEstimate {
 }
 
 export type FeatureEstimateBasis =
-  | "measured"
-  | "calibrated"
-  | "initiative-history"
-  | "workflow-history"
-  | "history"
-  | "defaults";
+  "measured" | "calibrated" | "initiative-history" | "workflow-history" | "history" | "defaults";
 
 /**
  * A feature's price at the stage shares runs of its routes measured (`routedStageShare`, #2963):

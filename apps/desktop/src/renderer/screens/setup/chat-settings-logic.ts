@@ -146,8 +146,7 @@ export function scopeValue<T>(value: SettingValue | undefined, scope: SettingSco
 type LibraryDocsMcp = { server: string; tool: string; args?: Record<string, string> };
 /** The library docs source as the server stores it: a directory or an MCP tool. */
 export type LibraryDocsValue =
-  | { dir: string; maxChars?: number }
-  | { mcp: LibraryDocsMcp; maxChars?: number };
+  { dir: string; maxChars?: number } | { mcp: LibraryDocsMcp; maxChars?: number };
 
 /** The editor's fields for a library docs source; `args` holds one `key=value` per line. */
 export interface LibraryDocsDraft {

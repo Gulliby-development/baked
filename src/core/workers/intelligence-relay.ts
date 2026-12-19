@@ -10,8 +10,7 @@ import type { WorkerLike } from "./rpc.js";
 
 /** What a borrowing thread asks the owning thread. */
 export type IntelligenceRelayRequest =
-  | { op: "attach"; cwd: string }
-  | { op: "call"; cwd: string; method: string; args: unknown[] };
+  { op: "attach"; cwd: string } | { op: "call"; cwd: string; method: string; args: unknown[] };
 
 /** The callback name a workflow worker sends relay requests under. */
 export const INTELLIGENCE_RELAY_CALLBACK = "intelligence";

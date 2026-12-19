@@ -21,10 +21,7 @@ import { fileHead, git, hasShebang, internalPath, looksSecret } from "../workflo
  * - `nested`: the folder is inside another repository; a second one would nest in it.
  */
 export type WorkspaceGitState =
-  | { kind: "ready" }
-  | { kind: "missing" }
-  | { kind: "no-commit" }
-  | { kind: "nested"; top: string };
+  { kind: "ready" } | { kind: "missing" } | { kind: "no-commit" } | { kind: "nested"; top: string };
 
 /** Whether `initWorkspaceGit` can bring the folder to `ready`. */
 export const canInitGit = (state: WorkspaceGitState): boolean =>

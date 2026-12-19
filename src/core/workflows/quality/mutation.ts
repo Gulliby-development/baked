@@ -82,12 +82,7 @@ export interface MutantOutcome extends Mutant {
 
 /** What made the mutants: the built-in operators or an installed ecosystem tool. */
 export type MutationEngine =
-  | "built-in"
-  | "stryker"
-  | "mutmut"
-  | "cargo-mutants"
-  | "pit"
-  | "go-mutesting";
+  "built-in" | "stryker" | "mutmut" | "cargo-mutants" | "pit" | "go-mutesting";
 
 export interface MutationResult {
   schemaVersion: 1;

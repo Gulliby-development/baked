@@ -36,8 +36,7 @@ import { FIELD_HALF, FL, FORM, NOTE, PAIR } from "./shared.js";
 
 /** What the dialog is open for: a new hook (maybe from a template or a copy), or an edit. */
 export type HookDialogState =
-  | { kind: "new"; form: HookForm | null }
-  | { kind: "edit"; form: HookForm; hook: HookCommand };
+  { kind: "new"; form: HookForm | null } | { kind: "edit"; form: HookForm; hook: HookCommand };
 
 const RISE = "animate-rise motion-reduce:animate-none";
 const CHIP =

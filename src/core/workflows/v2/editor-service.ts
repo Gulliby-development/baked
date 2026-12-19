@@ -221,8 +221,7 @@ export const reviewEditor = (state: EditorState, workspace: string): SaveReview 
   prepareSave(state, workspace);
 
 export type SaveOutcome =
-  | { saved: true; path: string }
-  | { saved: false; review: SaveReview; confirmationNeeded: boolean };
+  { saved: true; path: string } | { saved: false; review: SaveReview; confirmationNeeded: boolean };
 
 /**
  * Writes the working copy when `prepareSave` allows it: valid, changed, and with any new auto

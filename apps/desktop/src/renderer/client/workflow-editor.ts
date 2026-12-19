@@ -10,14 +10,7 @@ import { offers, WORKFLOW_DELETE_CAPABILITY, WORKFLOW_EDITOR_CAPABILITY } from "
 export type GateTarget = { kind: "stage"; stageId: string } | { kind: "transition"; id: string };
 export type Outcome = "passed" | "failed" | "changes_requested";
 export type StageType =
-  | "agent"
-  | "tasks"
-  | "check"
-  | "wait"
-  | "approval"
-  | "review"
-  | "reflection"
-  | "learn";
+  "agent" | "tasks" | "check" | "wait" | "approval" | "review" | "reflection" | "learn";
 
 /** The working copy: a schema 2 definition. The editor only sends it back. */
 export interface WorkingCopy {

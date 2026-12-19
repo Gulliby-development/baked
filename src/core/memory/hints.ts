@@ -211,14 +211,7 @@ function truncateSummary(s: string): string {
  *   default          → no imperative (volume hints still pass)
  */
 export type HintContext =
-  | "read"
-  | "grep"
-  | "edit"
-  | "git_status"
-  | "git_diff"
-  | "git_commit"
-  | "git_other"
-  | "default";
+  "read" | "grep" | "edit" | "git_status" | "git_diff" | "git_commit" | "git_other" | "default";
 
 function imperativeFor(ctx: HintContext): string {
   switch (ctx) {

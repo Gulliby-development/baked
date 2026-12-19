@@ -19,13 +19,7 @@ interface Range {
  * - `no-paths`: its boundary names no paths, or its pool's features name none; kept.
  */
 export type FewPathReason =
-  | "fewer-paths"
-  | "legal"
-  | "documentation"
-  | "not-fewer"
-  | "path-fit"
-  | "no-pool"
-  | "no-paths";
+  "fewer-paths" | "legal" | "documentation" | "not-fewer" | "path-fit" | "no-pool" | "no-paths";
 
 /**
  * The few-path rule on one feature, with `sizing.fewPathPrice` on (R92: the knob was on and no

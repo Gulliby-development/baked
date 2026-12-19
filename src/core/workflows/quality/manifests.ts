@@ -41,15 +41,7 @@ import {
 } from "./manifest-fields.js";
 
 export type Ecosystem =
-  | "npm"
-  | "pypi"
-  | "crates"
-  | "go"
-  | "nuget"
-  | "maven"
-  | "rubygems"
-  | "packagist"
-  | "luarocks";
+  "npm" | "pypi" | "crates" | "go" | "nuget" | "maven" | "rubygems" | "packagist" | "luarocks";
 
 export interface Dependency {
   ecosystem: Ecosystem;

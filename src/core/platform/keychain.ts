@@ -170,8 +170,7 @@ export function windowsKeychainAvailable(): boolean {
 }
 
 type ReadResult =
-  | { ok: true; store: Record<string, string> }
-  | { ok: false; reason: "missing" | "unreadable" };
+  { ok: true; store: Record<string, string> } | { ok: false; reason: "missing" | "unreadable" };
 
 function readEncryptedStore(): ReadResult {
   const file = windowsSecretsFile();
